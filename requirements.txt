@@ -1,4 +1,9 @@
 streamlit
 pandas
-plotly
 numpy
+plotly
+requests
+SQLAlchemy
+scikit-learn
+psycopg2-binary
+openpyxl
